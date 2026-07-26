@@ -1,0 +1,305 @@
+-- >> Start of training phase << --
+-- Starting training on experience 0 (Task 0) from train stream --
+Epoch 0 ended.
+	DiskUsage_Epoch/train_phase/train_stream/Task000 = 1544161.6328
+	DiskUsage_MB/train_phase/train_stream/Task000 = 1544161.6328
+	Loss_Epoch/train_phase/train_stream/Task000 = 1.3349
+	Loss_MB/train_phase/train_stream/Task000 = 0.3155
+	RunningTime_Epoch/train_phase/train_stream/Task000 = 0.0072
+	Time_Epoch/train_phase/train_stream/Task000 = 157.8139
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.6614
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9767
+-- >> End of training phase << --
+-- >> Start of eval phase << --
+-- Starting eval on experience 0 (Task 0) from test stream --
+> Eval on experience 0 (Task 0) from test stream ended.
+	CPUUsage_Exp/eval_phase/test_stream/Task000/Exp000 = 106.6160
+	DiskUsage_Exp/eval_phase/test_stream/Task000/Exp000 = 1544162.2812
+	Loss_Exp/eval_phase/test_stream/Task000/Exp000 = 0.2476
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp000 = 0.9859
+-- Starting eval on experience 1 (Task 0) from test stream --
+> Eval on experience 1 (Task 0) from test stream ended.
+	CPUUsage_Exp/eval_phase/test_stream/Task000/Exp001 = 106.4320
+	DiskUsage_Exp/eval_phase/test_stream/Task000/Exp001 = 1544162.6221
+	Loss_Exp/eval_phase/test_stream/Task000/Exp001 = 4.3218
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp001 = 0.0000
+-- Starting eval on experience 2 (Task 0) from test stream --
+> Eval on experience 2 (Task 0) from test stream ended.
+	CPUUsage_Exp/eval_phase/test_stream/Task000/Exp002 = 108.0984
+	DiskUsage_Exp/eval_phase/test_stream/Task000/Exp002 = 1544162.9629
+	Loss_Exp/eval_phase/test_stream/Task000/Exp002 = 4.6465
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp002 = 0.0000
+-- Starting eval on experience 3 (Task 0) from test stream --
+> Eval on experience 3 (Task 0) from test stream ended.
+	CPUUsage_Exp/eval_phase/test_stream/Task000/Exp003 = 108.2833
+	DiskUsage_Exp/eval_phase/test_stream/Task000/Exp003 = 1544163.3037
+	Loss_Exp/eval_phase/test_stream/Task000/Exp003 = 4.9069
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp003 = 0.0000
+-- Starting eval on experience 4 (Task 0) from test stream --
+> Eval on experience 4 (Task 0) from test stream ended.
+	CPUUsage_Exp/eval_phase/test_stream/Task000/Exp004 = 107.9611
+	DiskUsage_Exp/eval_phase/test_stream/Task000/Exp004 = 1544163.6445
+	Loss_Exp/eval_phase/test_stream/Task000/Exp004 = 4.4299
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp004 = 0.0000
+-- >> End of eval phase << --
+	ConfusionMatrix_Stream/eval_phase/test_stream = 
+tensor([[  0,   0,   0, 870, 110,   0,   0,   0,   0,   0],
+        [  0,   0,   0, 985, 150,   0,   0,   0,   0,   0],
+        [  0,   0,   0, 711, 321,   0,   0,   0,   0,   0],
+        [  0,   0,   0, 985,  25,   0,   0,   0,   0,   0],
+        [  0,   0,   0,   3, 979,   0,   0,   0,   0,   0],
+        [  0,   0,   0, 686, 206,   0,   0,   0,   0,   0],
+        [  0,   0,   0, 158, 800,   0,   0,   0,   0,   0],
+        [  0,   0,   0, 115, 913,   0,   0,   0,   0,   0],
+        [  0,   0,   0, 778, 196,   0,   0,   0,   0,   0],
+        [  0,   0,   0,  70, 939,   0,   0,   0,   0,   0]])
+	DiskUsage_Stream/eval_phase/test_stream/Task000 = 1544163.6445
+	Loss_Stream/eval_phase/test_stream/Task000 = 3.7063
+	StreamForgetting/eval_phase/test_stream = 0.0000
+	Top1_Acc_Stream/eval_phase/test_stream/Task000 = 0.1964
+-- >> Start of training phase << --
+-- Starting training on experience 1 (Task 0) from train stream --
+Epoch 0 ended.
+	DiskUsage_Epoch/train_phase/train_stream/Task000 = 1544178.2100
+	DiskUsage_MB/train_phase/train_stream/Task000 = 1544178.2100
+	Loss_Epoch/train_phase/train_stream/Task000 = 1.8864
+	Loss_MB/train_phase/train_stream/Task000 = 0.2921
+	RunningTime_Epoch/train_phase/train_stream/Task000 = 0.0028
+	Time_Epoch/train_phase/train_stream/Task000 = 185.5222
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.4845
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9686
+-- >> End of training phase << --
+-- >> Start of eval phase << --
+-- Starting eval on experience 0 (Task 0) from test stream --
+> Eval on experience 0 (Task 0) from test stream ended.
+	CPUUsage_Exp/eval_phase/test_stream/Task000/Exp000 = 108.0354
+	DiskUsage_Exp/eval_phase/test_stream/Task000/Exp000 = 1544178.8584
+	ExperienceForgetting/eval_phase/test_stream/Task000/Exp000 = 0.9418
+	Loss_Exp/eval_phase/test_stream/Task000/Exp000 = 2.4979
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp000 = 0.0442
+-- Starting eval on experience 1 (Task 0) from test stream --
+> Eval on experience 1 (Task 0) from test stream ended.
+	CPUUsage_Exp/eval_phase/test_stream/Task000/Exp001 = 108.0420
+	DiskUsage_Exp/eval_phase/test_stream/Task000/Exp001 = 1544179.2930
+	Loss_Exp/eval_phase/test_stream/Task000/Exp001 = 0.2227
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp001 = 0.9837
+-- Starting eval on experience 2 (Task 0) from test stream --
+> Eval on experience 2 (Task 0) from test stream ended.
+	CPUUsage_Exp/eval_phase/test_stream/Task000/Exp002 = 108.1937
+	DiskUsage_Exp/eval_phase/test_stream/Task000/Exp002 = 1544179.6338
+	Loss_Exp/eval_phase/test_stream/Task000/Exp002 = 4.8999
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp002 = 0.0000
+-- Starting eval on experience 3 (Task 0) from test stream --
+> Eval on experience 3 (Task 0) from test stream ended.
+	CPUUsage_Exp/eval_phase/test_stream/Task000/Exp003 = 108.1504
+	DiskUsage_Exp/eval_phase/test_stream/Task000/Exp003 = 1544179.9746
+	Loss_Exp/eval_phase/test_stream/Task000/Exp003 = 4.9526
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp003 = 0.0000
+-- Starting eval on experience 4 (Task 0) from test stream --
+> Eval on experience 4 (Task 0) from test stream ended.
+	CPUUsage_Exp/eval_phase/test_stream/Task000/Exp004 = 108.1340
+	DiskUsage_Exp/eval_phase/test_stream/Task000/Exp004 = 1544180.3154
+	Loss_Exp/eval_phase/test_stream/Task000/Exp004 = 4.7684
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp004 = 0.0000
+-- >> End of eval phase << --
+	ConfusionMatrix_Stream/eval_phase/test_stream = 
+tensor([[   0,   10,    0,    5,    0,    0,    0,    0,    0,  965],
+        [   0, 1128,    0,    0,    0,    0,    0,    0,    0,    7],
+        [   0,  434,    0,    0,    0,    0,    0,    0,    0,  598],
+        [   0,  403,    0,   88,    0,    0,    0,    0,    0,  519],
+        [   0,   42,    0,    0,    0,    0,    0,    0,    0,  940],
+        [   0,  153,    0,    5,    0,    0,    0,    0,    0,  734],
+        [   0,  103,    0,    0,    0,    0,    0,    0,    0,  855],
+        [   0,  113,    0,    0,    0,    0,    0,    0,    0,  915],
+        [   0,  214,    0,    0,    0,    0,    0,    0,    0,  760],
+        [   0,   28,    0,    0,    0,    0,    0,    0,    0,  981]])
+	DiskUsage_Stream/eval_phase/test_stream/Task000 = 1544180.3154
+	Loss_Stream/eval_phase/test_stream/Task000 = 3.4017
+	StreamForgetting/eval_phase/test_stream = 0.9418
+	Top1_Acc_Stream/eval_phase/test_stream/Task000 = 0.2197
+-- >> Start of training phase << --
+-- Starting training on experience 2 (Task 0) from train stream --
+Epoch 0 ended.
+	DiskUsage_Epoch/train_phase/train_stream/Task000 = 1544193.9268
+	DiskUsage_MB/train_phase/train_stream/Task000 = 1544193.9268
+	Loss_Epoch/train_phase/train_stream/Task000 = 2.2880
+	Loss_MB/train_phase/train_stream/Task000 = 0.7115
+	RunningTime_Epoch/train_phase/train_stream/Task000 = 0.0030
+	Time_Epoch/train_phase/train_stream/Task000 = 162.9809
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.3414
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.7529
+-- >> End of training phase << --
+-- >> Start of eval phase << --
+-- Starting eval on experience 0 (Task 0) from test stream --
+> Eval on experience 0 (Task 0) from test stream ended.
+	CPUUsage_Exp/eval_phase/test_stream/Task000/Exp000 = 108.1777
+	DiskUsage_Exp/eval_phase/test_stream/Task000/Exp000 = 1544194.5752
+	ExperienceForgetting/eval_phase/test_stream/Task000/Exp000 = 0.9859
+	Loss_Exp/eval_phase/test_stream/Task000/Exp000 = 2.6455
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp000 = 0.0000
+-- Starting eval on experience 1 (Task 0) from test stream --
+> Eval on experience 1 (Task 0) from test stream ended.
+	CPUUsage_Exp/eval_phase/test_stream/Task000/Exp001 = 108.1799
+	DiskUsage_Exp/eval_phase/test_stream/Task000/Exp001 = 1544195.0098
+	ExperienceForgetting/eval_phase/test_stream/Task000/Exp001 = 0.3694
+	Loss_Exp/eval_phase/test_stream/Task000/Exp001 = 0.9618
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp001 = 0.6143
+-- Starting eval on experience 2 (Task 0) from test stream --
+> Eval on experience 2 (Task 0) from test stream ended.
+	CPUUsage_Exp/eval_phase/test_stream/Task000/Exp002 = 108.1608
+	DiskUsage_Exp/eval_phase/test_stream/Task000/Exp002 = 1544195.4443
+	Loss_Exp/eval_phase/test_stream/Task000/Exp002 = 0.6109
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp002 = 0.8275
+-- Starting eval on experience 3 (Task 0) from test stream --
+> Eval on experience 3 (Task 0) from test stream ended.
+	CPUUsage_Exp/eval_phase/test_stream/Task000/Exp003 = 108.0973
+	DiskUsage_Exp/eval_phase/test_stream/Task000/Exp003 = 1544195.7852
+	Loss_Exp/eval_phase/test_stream/Task000/Exp003 = 3.9297
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp003 = 0.0000
+-- Starting eval on experience 4 (Task 0) from test stream --
+> Eval on experience 4 (Task 0) from test stream ended.
+	CPUUsage_Exp/eval_phase/test_stream/Task000/Exp004 = 108.1041
+	DiskUsage_Exp/eval_phase/test_stream/Task000/Exp004 = 1544196.1260
+	Loss_Exp/eval_phase/test_stream/Task000/Exp004 = 3.7473
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp004 = 0.0000
+-- >> End of eval phase << --
+	ConfusionMatrix_Stream/eval_phase/test_stream = 
+tensor([[ 973,    0,    0,    0,    0,    7,    0,    0,    0,    0],
+        [   1, 1112,    0,    0,    0,   22,    0,    0,    0,    0],
+        [ 641,  308,    0,    0,    0,   78,    0,    0,    0,    5],
+        [ 346,   55,    0,    0,    0,  607,    0,    0,    0,    2],
+        [ 290,   39,    0,    0,    0,  368,    0,    0,    0,  285],
+        [ 271,   45,    0,    0,    0,  576,    0,    0,    0,    0],
+        [ 683,   61,    0,    0,    0,  202,    0,    0,    0,   12],
+        [ 348,  132,    0,    0,    0,  497,    0,    0,    0,   51],
+        [ 246,   51,    0,    0,    0,  677,    0,    0,    0,    0],
+        [ 240,   18,    0,    0,    0,  546,    0,    0,    0,  205]])
+	DiskUsage_Stream/eval_phase/test_stream/Task000 = 1544196.1260
+	Loss_Stream/eval_phase/test_stream/Task000 = 2.3787
+	StreamForgetting/eval_phase/test_stream = 0.6777
+	Top1_Acc_Stream/eval_phase/test_stream/Task000 = 0.2866
+-- >> Start of training phase << --
+-- Starting training on experience 3 (Task 0) from train stream --
+Epoch 0 ended.
+	DiskUsage_Epoch/train_phase/train_stream/Task000 = 1544210.0605
+	DiskUsage_MB/train_phase/train_stream/Task000 = 1544210.0605
+	Loss_Epoch/train_phase/train_stream/Task000 = 2.3853
+	Loss_MB/train_phase/train_stream/Task000 = 1.0246
+	RunningTime_Epoch/train_phase/train_stream/Task000 = 0.0029
+	Time_Epoch/train_phase/train_stream/Task000 = 171.5122
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.2775
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9219
+-- >> End of training phase << --
+-- >> Start of eval phase << --
+-- Starting eval on experience 0 (Task 0) from test stream --
+> Eval on experience 0 (Task 0) from test stream ended.
+	CPUUsage_Exp/eval_phase/test_stream/Task000/Exp000 = 108.0772
+	DiskUsage_Exp/eval_phase/test_stream/Task000/Exp000 = 1544210.7090
+	ExperienceForgetting/eval_phase/test_stream/Task000/Exp000 = 0.9859
+	Loss_Exp/eval_phase/test_stream/Task000/Exp000 = 2.6615
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp000 = 0.0000
+-- Starting eval on experience 1 (Task 0) from test stream --
+> Eval on experience 1 (Task 0) from test stream ended.
+	CPUUsage_Exp/eval_phase/test_stream/Task000/Exp001 = 108.1803
+	DiskUsage_Exp/eval_phase/test_stream/Task000/Exp001 = 1544211.1436
+	ExperienceForgetting/eval_phase/test_stream/Task000/Exp001 = 0.5061
+	Loss_Exp/eval_phase/test_stream/Task000/Exp001 = 1.5496
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp001 = 0.4776
+-- Starting eval on experience 2 (Task 0) from test stream --
+> Eval on experience 2 (Task 0) from test stream ended.
+	CPUUsage_Exp/eval_phase/test_stream/Task000/Exp002 = 108.1998
+	DiskUsage_Exp/eval_phase/test_stream/Task000/Exp002 = 1544211.5781
+	ExperienceForgetting/eval_phase/test_stream/Task000/Exp002 = 0.4557
+	Loss_Exp/eval_phase/test_stream/Task000/Exp002 = 1.4258
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp002 = 0.3718
+-- Starting eval on experience 3 (Task 0) from test stream --
+> Eval on experience 3 (Task 0) from test stream ended.
+	CPUUsage_Exp/eval_phase/test_stream/Task000/Exp003 = 108.2890
+	DiskUsage_Exp/eval_phase/test_stream/Task000/Exp003 = 1544212.0127
+	Loss_Exp/eval_phase/test_stream/Task000/Exp003 = 0.9083
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp003 = 0.9508
+-- Starting eval on experience 4 (Task 0) from test stream --
+> Eval on experience 4 (Task 0) from test stream ended.
+	CPUUsage_Exp/eval_phase/test_stream/Task000/Exp004 = 108.2088
+	DiskUsage_Exp/eval_phase/test_stream/Task000/Exp004 = 1544212.3535
+	Loss_Exp/eval_phase/test_stream/Task000/Exp004 = 3.5675
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp004 = 0.0000
+-- >> End of eval phase << --
+	ConfusionMatrix_Stream/eval_phase/test_stream = 
+tensor([[661,   0,   0,   0,   0,   0, 184,   0, 135,   0],
+        [  0, 978,   0,   0,   0,   4,   4,   0, 149,   0],
+        [ 25,  38,   0,   0,   0,   2, 452,   0, 515,   0],
+        [  9,   7,   0,   0,   0,  42,  54,   0, 898,   0],
+        [  0,   2,   0,   0,   0,  29, 629,   0, 248,  74],
+        [  8,   6,   0,   0,   0,  35, 140,   0, 703,   0],
+        [  1,   3,   0,   0,   0,   0, 925,   0,  29,   0],
+        [ 30,  28,   0,   0,   0,  79,  81,   0, 803,   7],
+        [  0,   1,   0,   0,   0,   2,  59,   0, 912,   0],
+        [  1,   1,   0,   0,   0,  37, 258,   0, 666,  46]])
+	DiskUsage_Stream/eval_phase/test_stream/Task000 = 1544212.3535
+	Loss_Stream/eval_phase/test_stream/Task000 = 2.0397
+	StreamForgetting/eval_phase/test_stream = 0.6492
+	Top1_Acc_Stream/eval_phase/test_stream/Task000 = 0.3557
+-- >> Start of training phase << --
+-- Starting training on experience 4 (Task 0) from train stream --
+Epoch 0 ended.
+	DiskUsage_Epoch/train_phase/train_stream/Task000 = 1544226.5957
+	DiskUsage_MB/train_phase/train_stream/Task000 = 1544226.5957
+	Loss_Epoch/train_phase/train_stream/Task000 = 2.3972
+	Loss_MB/train_phase/train_stream/Task000 = 1.1400
+	RunningTime_Epoch/train_phase/train_stream/Task000 = 0.0029
+	Time_Epoch/train_phase/train_stream/Task000 = 177.7882
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.2530
+	Top1_Acc_MB/train_phase/train_stream/Task000 = 0.9283
+-- >> End of training phase << --
+-- >> Start of eval phase << --
+-- Starting eval on experience 0 (Task 0) from test stream --
+> Eval on experience 0 (Task 0) from test stream ended.
+	CPUUsage_Exp/eval_phase/test_stream/Task000/Exp000 = 108.2474
+	DiskUsage_Exp/eval_phase/test_stream/Task000/Exp000 = 1544227.2441
+	ExperienceForgetting/eval_phase/test_stream/Task000/Exp000 = 0.9859
+	Loss_Exp/eval_phase/test_stream/Task000/Exp000 = 2.7149
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp000 = 0.0000
+-- Starting eval on experience 1 (Task 0) from test stream --
+> Eval on experience 1 (Task 0) from test stream ended.
+	CPUUsage_Exp/eval_phase/test_stream/Task000/Exp001 = 108.1730
+	DiskUsage_Exp/eval_phase/test_stream/Task000/Exp001 = 1544227.6787
+	ExperienceForgetting/eval_phase/test_stream/Task000/Exp001 = 0.6068
+	Loss_Exp/eval_phase/test_stream/Task000/Exp001 = 1.9901
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp001 = 0.3769
+-- Starting eval on experience 2 (Task 0) from test stream --
+> Eval on experience 2 (Task 0) from test stream ended.
+	CPUUsage_Exp/eval_phase/test_stream/Task000/Exp002 = 108.1827
+	DiskUsage_Exp/eval_phase/test_stream/Task000/Exp002 = 1544228.1133
+	ExperienceForgetting/eval_phase/test_stream/Task000/Exp002 = 0.7468
+	Loss_Exp/eval_phase/test_stream/Task000/Exp002 = 2.1518
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp002 = 0.0807
+-- Starting eval on experience 3 (Task 0) from test stream --
+> Eval on experience 3 (Task 0) from test stream ended.
+	CPUUsage_Exp/eval_phase/test_stream/Task000/Exp003 = 106.9982
+	DiskUsage_Exp/eval_phase/test_stream/Task000/Exp003 = 1544236.7549
+	ExperienceForgetting/eval_phase/test_stream/Task000/Exp003 = 0.6620
+	Loss_Exp/eval_phase/test_stream/Task000/Exp003 = 1.5007
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp003 = 0.2888
+-- Starting eval on experience 4 (Task 0) from test stream --
+> Eval on experience 4 (Task 0) from test stream ended.
+	CPUUsage_Exp/eval_phase/test_stream/Task000/Exp004 = 108.0831
+	DiskUsage_Exp/eval_phase/test_stream/Task000/Exp004 = 1544237.1895
+	Loss_Exp/eval_phase/test_stream/Task000/Exp004 = 0.9479
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp004 = 0.9476
+-- >> End of eval phase << --
+	ConfusionMatrix_Stream/eval_phase/test_stream = 
+tensor([[ 150,    0,  780,    0,    0,    0,   15,   13,   22,    0],
+        [   0,  808,  265,    0,    0,    0,    0,   58,    4,    0],
+        [   0,    1, 1000,    0,    0,    0,    9,   19,    3,    0],
+        [   0,    3,  682,    0,    0,    5,    5,  120,  195,    0],
+        [   0,    0,  298,    0,    0,    0,   80,  602,    0,    2],
+        [   0,    1,  426,    0,    0,    1,   15,  244,  205,    0],
+        [   0,    2,  483,    0,    0,    0,  469,    1,    3,    0],
+        [   0,    8,   63,    0,    0,    0,    4,  952,    1,    0],
+        [   0,    0,  755,    0,    0,    0,    4,  126,   89,    0],
+        [   0,    0,  117,    0,    0,    0,    6,  885,    1,    0]])
+	DiskUsage_Stream/eval_phase/test_stream/Task000 = 1544237.1895
+	Loss_Stream/eval_phase/test_stream/Task000 = 1.8555
+	StreamForgetting/eval_phase/test_stream = 0.7504
+	Top1_Acc_Stream/eval_phase/test_stream/Task000 = 0.3469
